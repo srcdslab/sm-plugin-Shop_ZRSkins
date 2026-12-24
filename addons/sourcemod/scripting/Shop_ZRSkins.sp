@@ -19,7 +19,7 @@ public Plugin myinfo =
 	name 			= "[Shop] ZR Skins",
 	author 			= "AlexTheRegent, .Rushaway",
 	description 	= "Buy ZR skins in the shop",
-	version 		= "1.2.6",
+	version 		= "1.2.7",
 	url 			= ""
 };
 
